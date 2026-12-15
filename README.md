@@ -149,19 +149,23 @@ flowchart TD
 
 ### E-Commerce Analytics Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+<img width="1366" height="768" alt="Dashboard" src="https://github.com/user-attachments/assets/e348a3ce-1481-4249-b5ce-45eda75198df" />
+
 
 ### Pivot Table Analysis
 
-![Pivot Analysis](screenshots/pivot_analysis.png)
+<img width="1366" height="768" alt="Pivot_Analysis" src="https://github.com/user-attachments/assets/c77cb95c-6e3c-44d8-a425-47c81c2158a9" />
+
 
 ### AI-Powered Chatbot
 
-![AI Chatbot](screenshots/ai_chatbot.png)
+<img width="1366" height="768" alt="AI_Chatbot" src="https://github.com/user-attachments/assets/8a8f9c6c-36af-4a44-9056-996e803efc3b" />
+
 
 ### Automated Chat History
 
-![Chat History](screenshots/chat_history.png)
+<img width="1366" height="768" alt="Chat_History" src="https://github.com/user-attachments/assets/1cf9f834-766a-42f5-a94b-792ef09cf306" />
+
 
 ## Sample Business Questions
 
